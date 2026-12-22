@@ -67,9 +67,8 @@ All monetization URLs are centralized in `data/monetization.json`:
 - **Performer Seeding & Concierge Engine Fixed:** Scouted **16 real US stilt walker troupes/acts** into `ops/grokbot-inbox.json` and generated 16 personalized founding-performer outreach packets in `ops/outreach-queue.json`.
 
 ### Remaining External-Account Actions (Require Beau's Login/Info)
-1. **Stripe Payment Link Redirects (`acct_1RHX4JBRTVk7hxRF`):** `beaucarnes@gmail.com` Google SSO logged into a sandbox account without access to `acct_1RHX4JBRTVk7hxRF` (`Beau Media LLC`). Sign into your live Beau Media LLC Stripe account -> Payment Links -> **After payment -> Redirect**:
-   - `$24` Contract Pack (`00wcN4eFabDzfJv4cKbo40b`) -> `https://stiltwalker.net/downloads/contract-pack-4f9a2c/`
-   - `$29` Haunt SOP (`6oU4gyfJefTPdBn4cKbo40c`) -> `https://stiltwalker.net/downloads/haunt-sop-7e3b8d/`
+> Live tracking list: **`ops/OWNER_CHECKLIST.md`**
+1. ~~**Stripe Payment Link Redirects**~~ — **DONE Dec 22, 2026.** `$24` Contract Pack -> `/downloads/contract-pack-4f9a2c/`, `$29` Haunt SOP -> `/downloads/haunt-sop-7e3b8d/` (verified in the live Beau Media LLC dashboard).
 2. **Amazon Associates & Affiliate Sign-Ups:** Checked `affiliate-program.amazon.com` in Chrome — your current Amazon login does not have an Associates account yet. Sign up for Amazon Associates (plus Thimble/Impact & Bark/Awin) and drop real IDs into `data/monetization.json`.
 3. **Unpause Microsoft Ads `#571985127`** once Stripe redirects & affiliate tags are live.
 4. **Paste Daily Routine Into Grok Bot:** Paste the routine prompt from `ops/GROKBOT_PLAYBOOK.md` into Grok Bot's macOS UI so it scouts X/social daily into `ops/grokbot-inbox.json`.
