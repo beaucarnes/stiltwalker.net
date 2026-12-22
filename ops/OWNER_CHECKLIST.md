@@ -10,7 +10,7 @@ Keep this file current. Check items off (`[x]`) as they are done, in order.
 - [x] **Amazon US tax & payout info** — Verified Dec 22, 2026 on Store ID `bcar08-20`: **United States tax information is Complete** and bank payout (`Lake Michigan Credit Union ****433`) is active ("No further action required"). Only Canada (`0.00 CAD`) shows Incomplete, which does not block US `amazon.com` earnings.
 - [ ] **Thimble insurance affiliate** (via Impact, https://impact.com) — apply; swap real tracking link into `affiliates.thimbleInsuranceUrl`.
 - [ ] **Bark partner program** (via Awin, https://www.awin.com) — apply; swap real tracking link into `affiliates.barkBackfillUrl`.
-- [x] **Restart Microsoft Ads campaign #571985127** (account `EffortlessInvoice.com (G107NA7A)`) at `$1.50/day` — done & verified Dec 22, 2026 (EffortlessInvoice campaign left paused). Updated `ops/budget-ledger.json` (`$46.25/mo` allocated, `$3.75/mo` reserve) and `HANDOFF.md`.
+- [ ] **Restart Microsoft Ads campaign #571985127** (account `EffortlessInvoice.com (G107NA7A)`) at `$1.50/day` — kept **PAUSED** per Beau until everything is verified end-to-end (all campaigns verified Paused Dec 22, 2026). Then update `ops/budget-ledger.json` (`$46.25/mo` allocated) and `HANDOFF.md`.
 - [x] **Grok Bot daily routine** — Beau ran the playbook prompt in `/Applications/Grok Bot.app` on Dec 22, 2026. Updated `ops/GROKBOT_PLAYBOOK.md` path to `/Users/fcc/stiltwalker/ops/grokbot-inbox.json` for this Mac (verify next scheduled run writes to this path).
 
 ## After launch

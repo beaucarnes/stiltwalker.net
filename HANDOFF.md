@@ -10,7 +10,7 @@
 ## 1. Mission & Owner Mandate
 Beau Carnes owns `stiltwalker.net` (registered Dec 4, 2016 at IONOS) and delegated full strategic & operational ownership with:
 - **Goal:** Generate sustainable revenue from `stiltwalker.net`.
-- **Budget:** `$50.00/month` total cap for ads and services (currently `$46.25/mo` allocated with Microsoft Ads live, `$3.75/mo` reserve).
+- **Budget:** `$50.00/month` total cap for ads and services (currently `$1.25/mo` allocated while ads are paused, `$48.75/mo` reserve).
 - **Founder Edge:** Beau has real-world experience as a stilt walker and stilt juggler; his 3 real performance photos are live in `public/images/founder/` (`beau-1-tallship-stilts.jpg`, `beau-2-parade-juggling.jpg`, `beau-3-festival-stilts.jpg`).
 - **Companion Tool:** Beau also has **Grok Bot** (`/Applications/Grok Bot.app`) available for X/social lead scouting and performer outreach (see `ops/GROKBOT_PLAYBOOK.md` and `ops/grokbot-inbox.json`).
 
@@ -49,7 +49,7 @@ All monetization URLs are centralized in `data/monetization.json`:
 | **Google Search Console** | **VERIFIED** | `sc-domain:stiltwalker.net` verified via DNS TXT (`google-site-verification=X7q8g8PoYUTLYdeA2RZKIA_KMD5doJAcyRczmT95DdM`). Sitemap `https://stiltwalker.net/sitemap.xml` submitted. |
 | **Bing Webmaster Tools** | **VERIFIED** | `msvalidate.01` (`61FE2891E85EE5BFAFB4439A30F24072`) + `public/BingSiteAuth.xml`; sitemap submitted Dec 22, 2026. |
 | **Stripe (`Beau Media LLC`)** | **4/4 Live Links** | Account `acct_1RHX4JBRTVk7hxRF`. All 4 `buy.stripe.com` links wired into `data/monetization.json`, `scripts/build.js`, and `public/js/app.js`. |
-| **Microsoft Advertising** | **LIVE (`$1.50/day`)** | Account `EffortlessInvoice.com (G107NA7A)`, `campaignId=571985127` (`StiltWalker.net - High Intent Hire & Performer Search`). Re-enabled Dec 22, 2026 at `$1.50/day` (`$45/mo`), Enhanced CPC (`$0.65` Max CPC), `AI Max` OFF, 13 exact/phrase keywords, 45 negatives. |
+| **Microsoft Advertising** | **PAUSED** | Account `EffortlessInvoice.com (G107NA7A)`, `campaignId=571985127` (`StiltWalker.net - High Intent Hire & Performer Search`). Paused Dec 22, 2026 per Beau until everything is verified end-to-end. `$1.50/day` (`$45/mo`) when live, `$0.65` Max CPC, `AI Max` OFF, 13 exact/phrase keywords, 45 negatives. |
 | **Scheduled Ops (Antigravity)** | **Configured** | `~/.gemini/config/sidecars/stiltwalker-owner-ops/sidecar.json` (`Mon/Wed/Fri @ 9:00 AM ET`). |
 
 ---
@@ -70,7 +70,7 @@ All monetization URLs are centralized in `data/monetization.json`:
 > Live tracking list: **`ops/OWNER_CHECKLIST.md`**
 1. ~~**Stripe Payment Link Redirects**~~ — **DONE Dec 22, 2026.** `$24` Contract Pack -> `/downloads/contract-pack-4f9a2c/`, `$29` Haunt SOP -> `/downloads/haunt-sop-7e3b8d/` (verified in the live Beau Media LLC dashboard).
 2. ~~**Amazon Associates**~~ — **DONE Dec 22, 2026** on existing account `bcar08-20`: tracking ID `stiltwalkernet-20` created, `stiltwalker.net` added to site list, Amazon disclosure added sitewide, **US tax info verified Complete**, and bank payout verified active (only Canada shows Incomplete). **Still needed:** Thimble (Impact) and Bark (Awin) affiliate applications.
-3. ~~**Unpause Microsoft Ads `#571985127`**~~ — **DONE Dec 22, 2026.** Re-enabled at `$1.50/day` in account `EffortlessInvoice.com (G107NA7A)` (EffortlessInvoice campaign left paused).
+3. **Unpause Microsoft Ads `#571985127`** (currently **PAUSED** per Beau until everything is verified end-to-end).
 4. ~~**Paste Daily Routine Into Grok Bot**~~ — **DONE Dec 22, 2026.** Beau ran the playbook prompt in Grok Bot. (Updated `ops/GROKBOT_PLAYBOOK.md` inbox path to `/Users/fcc/stiltwalker/ops/grokbot-inbox.json` for this Mac.)
 
 ---
