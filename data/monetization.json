@@ -8,9 +8,11 @@
     "domainExpiryDate": "2027-12-04",
     "leadCapture": {
       "primaryEndpoint": "/api/submit",
-      "fallbackEndpoint": "https://formsubmit.co/ajax/beaucarnes@gmail.com",
-      "fallbackProvider": "formsubmit",
-      "notifyEmail": "beaucarnes@gmail.com"
+      "fallbackEndpoint": "https://docs.google.com/forms/d/e/1FAIpQLSePxnlrC5TjQRpXoIGKN-olzt2Q0lsTRU_LXelTTmKmfWVvfQ/formResponse",
+      "fallbackField": "entry.1592481116",
+      "fallbackProvider": "google_forms",
+      "responsesDashboardUrl": "https://docs.google.com/forms/d/1d1Qo2edjJ8gyGAzi7TmE8OnimG7TKnCbHaCCNhhtGvY/edit#responses",
+      "notifyEmail": "beau@freecodecamp.org"
     },
     "analytics": {
       "cloudflareBeaconToken": "",

@@ -309,38 +309,76 @@
       const swCfg = window.__STILTWALKER_CONFIG__ || {};
       const primaryEndpoint = (swCfg.leadCapture && swCfg.leadCapture.primaryEndpoint) || "/api/submit";
       const fallbackEndpoint = (swCfg.leadCapture && swCfg.leadCapture.fallbackEndpoint) || "";
+      const fallbackField = (swCfg.leadCapture && swCfg.leadCapture.fallbackField) || "";
+      const fallbackProvider = (swCfg.leadCapture && swCfg.leadCapture.fallbackProvider) || "";
+
+      async function fetchWithTimeout(url, options, timeoutMs) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), timeoutMs);
+        try {
+          return await fetch(url, Object.assign({}, options, { signal: controller.signal }));
+        } finally {
+          clearTimeout(timer);
+        }
+      }
 
       let delivered = false;
       try {
-        const res = await fetch(primaryEndpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(payload)
-        });
+        const res = await fetchWithTimeout(
+          primaryEndpoint,
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(payload)
+          },
+          2500
+        );
         if (res.ok) delivered = true;
       } catch (_) {
-        // Primary /api/submit unavailable on static GitHub Pages; try serverless email fallback
+        // Primary /api/submit unavailable on static GitHub Pages; use fast serverless fallback
       }
 
       if (!delivered && fallbackEndpoint) {
         try {
-          const subjectMap = {
-            quote: `[StiltWalker.net] New Quote Lead — ${payload.city || "US"} (${payload.eventType || "Event"})`,
-            performer: `[StiltWalker.net] New Performer Signup — ${payload.stageName || payload.name || "Artist"} (${payload.city || "US"})`,
-            rider_magnet: `[StiltWalker.net] New Safety Rider Lead — ${payload.email || "Performer"}`
-          };
-          const fallbackPayload = Object.assign({}, payload, {
-            _subject: subjectMap[payload.formType] || `[StiltWalker.net] New Submission (${payload.formType || "form"})`,
-            _template: "table",
-            _captcha: "false"
-          });
-          if (payload.email) fallbackPayload._replyto = payload.email;
-          const fbRes = await fetch(fallbackEndpoint, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", Accept: "application/json" },
-            body: JSON.stringify(fallbackPayload)
-          });
-          if (fbRes.ok) delivered = true;
+          if (fallbackProvider === "google_forms" && fallbackField) {
+            const summaryLines = [
+              `FORM TYPE: ${(payload.formType || "inquiry").toUpperCase()}`,
+              `CITY: ${payload.city || "N/A"}`,
+              `NAME / STAGE: ${payload.stageName || payload.name || "N/A"}`,
+              `EMAIL: ${payload.email || "N/A"}`,
+              `EVENT TYPE / TIER: ${payload.eventType || payload.tier || "N/A"}`,
+              `EVENT DATE: ${payload.eventDate || "N/A"}`,
+              `CEILING / APPARATUS: ${payload.venueSpec || payload.ceiling || payload.apparatus || "N/A"}`,
+              `NOTES / PORTFOLIO: ${payload.notes || payload.portfolio || "N/A"}`,
+              `PAGE: ${payload.pageUrl}`,
+              `SUBMITTED: ${payload.submittedAt}`,
+              `RAW JSON: ${JSON.stringify(payload)}`
+            ].join("\n");
+            const params = new URLSearchParams();
+            params.set(fallbackField, summaryLines);
+            await fetchWithTimeout(
+              fallbackEndpoint,
+              {
+                method: "POST",
+                mode: "no-cors",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: params.toString()
+              },
+              5000
+            );
+            delivered = true;
+          } else {
+            const fbRes = await fetchWithTimeout(
+              fallbackEndpoint,
+              {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Accept: "application/json" },
+                body: JSON.stringify(payload)
+              },
+              5000
+            );
+            if (fbRes.ok) delivered = true;
+          }
         } catch (_) {
           // Offline / network blocked fallback
         }

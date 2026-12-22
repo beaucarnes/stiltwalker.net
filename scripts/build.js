@@ -82,7 +82,9 @@ function renderLayout({ title, description, route, activeNav, schemaJson, bodyHt
   const publicClientConfig = {
     leadCapture: {
       primaryEndpoint: (config.site.leadCapture && config.site.leadCapture.primaryEndpoint) || "/api/submit",
-      fallbackEndpoint: (config.site.leadCapture && config.site.leadCapture.fallbackEndpoint) || ""
+      fallbackEndpoint: (config.site.leadCapture && config.site.leadCapture.fallbackEndpoint) || "",
+      fallbackField: (config.site.leadCapture && config.site.leadCapture.fallbackField) || "",
+      fallbackProvider: (config.site.leadCapture && config.site.leadCapture.fallbackProvider) || ""
     },
     stripe: {
       featuredProMonthly: config.products.featuredProMonthly.stripePaymentLink || "",

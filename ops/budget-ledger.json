@@ -1,32 +1,32 @@
 {
   "monthlyCapUsd": 50.0,
-  "currentPhase": "Phase 1 LIVE: $1.50/day Microsoft Search Ads + Organic SEO & Performer Concierge Flywheel",
-  "currentMonthAllocatedUsd": 46.25,
+  "currentPhase": "Phase 1B: Microsoft Ads PAUSED during QA; Organic SEO (GSC 34 indexed, Bing Verified) + Tested Google Forms Lead Capture",
+  "currentMonthAllocatedUsd": 1.25,
   "currentMonthRevenueUsd": 0.0,
   "allocations": [
     {
-      "item": "Domain Renewal Reserve (stiltwalker.net @ IONOS — Auto-Renew Verified ON for 2026-12-04)",
+      "item": "Domain Renewal Reserve (stiltwalker.net @ IONOS — Auto-Renew Verified ON for 2027-12-04)",
       "monthlyCostUsd": 1.25,
       "status": "active",
       "notes": "IONOS DNS pointed to GitHub Pages (185.199.108-111.153) + HTTPS enforced."
     },
     {
-      "item": "Hosting, SSL, Sitemap & Verification (GitHub Pages + Google Search Console Verified)",
+      "item": "Hosting, SSL, Sitemap & Verification (GitHub Pages + GSC & Bing Webmaster Verified)",
       "monthlyCostUsd": 0.0,
       "status": "active",
-      "notes": "https://stiltwalker.net/ live (HTTP/2 200) with Let's Encrypt SSL and 36-page sitemap submitted to GSC."
+      "notes": "https://stiltwalker.net/ live (HTTP/2 200), 34/36 pages indexed in GSC (1.6K impr, 13 clicks), Bing Webmaster verified + sitemap submitted."
     },
     {
       "item": "Microsoft Advertising Search Campaign #571985127 ($1.50/day • $0.65 Max CPC)",
-      "monthlyCostUsd": 45.0,
-      "status": "active",
-      "notes": "Live campaign targeting exact/phrase match [hire a stilt walker], [stilt walker for hire], [hora loca stilt walkers], [stilt walker insurance], and 'dura stilts'."
+      "monthlyCostUsd": 0.0,
+      "status": "paused",
+      "notes": "PAUSED Dec 22, 2026 per Beau until all funnels are verified. 45 negative keywords added (birds, houses on stilts, drywall repair, DIY)."
     },
     {
-      "item": "Contingency Reserve",
-      "monthlyCostUsd": 3.75,
+      "item": "Unallocated Budget Reserve",
+      "monthlyCostUsd": 48.75,
       "status": "reserve",
-      "notes": "Unallocated buffer inside the $50.00/month cap."
+      "notes": "Available inside the $50.00/month cap when ready to unpause Microsoft Ads."
     }
   ],
   "revenueStreams": {

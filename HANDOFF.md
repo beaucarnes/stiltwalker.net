@@ -57,24 +57,22 @@ All monetization URLs are centralized in `data/monetization.json`:
 ## 4. Progress Completed & Remaining External-Account Steps
 
 ### Completed & Deployed (Dec 22, 2026)
-- **Server-Side Lead Capture Live on GitHub Pages:** `public/js/app.js` now tries `/api/submit` (Cloudflare Pages / local dev) and automatically falls back to `https://formsubmit.co/ajax/beaucarnes@gmail.com` (`data/monetization.json -> site.leadCapture`) with structured email tables (`_template: "table"`, `_replyto`, `_subject`) so zero paid-ad leads are lost to `localStorage`.
-- **Digital Product Fulfillment Hubs Built & Ready:** Expanded both deliverables (`ops/digital-products/pro-stilt-contract-pack.md` — full 14-point inspection + 4 documents; `ops/digital-products/haunt-stilt-safety-sop.md` — full 5-section SOP + fog-traction matrix), compiled print-ready **PDF + editable DOCX + MD**, and built unlisted `noindex, nofollow` download pages (excluded from `sitemap.xml` and `robots.txt`):
+- **Microsoft Ads Campaign `#571985127` PAUSED & Cleaned:** Paused StiltWalker.net campaign in Microsoft Advertising (EffortlessInvoice left untouched) and saved all **45 phrase-match negative keywords** (`ops/microsoft-ads-negatives.txt`) directly inside Campaign `#571985127`.
+- **Bing Webmaster Tools VERIFIED + Sitemap Submitted:** Verified `https://stiltwalker.net/` via `msvalidate.01` HTML meta tag and submitted `https://stiltwalker.net/sitemap.xml`.
+- **Google Search Console Audited:** Verified **34 indexed pages**, **1.6K impressions**, **13 clicks**, avg position **21**, ranking for `stilt walkers near me`, `stilt performers`, `stiltwalker`, `led stilt walkers san diego`, and `stilt walkers for hire`.
+- **Fast Server-Side Lead Capture Live & Verified (Google Forms + Email Alerts):** Replaced hanging FormSubmit endpoint with a dedicated public Google Form (`StiltWalker.net Leads`, `https://docs.google.com/forms/d/1d1Qo2edjJ8gyGAzi7TmE8OnimG7TKnCbHaCCNhhtGvY/edit#responses`) with **email notifications enabled** (`beau@freecodecamp.org`). Tested end-to-end (`HTTP 200` in `367ms`) with `AbortController` timeouts in `public/js/app.js`.
+- **Digital Product Fulfillment Hubs Live (`HTTP 200`):** Both unlisted `noindex, nofollow` download pages with print-ready **PDF + editable DOCX + MD** are live:
   - `$24` Contract Pack Download Hub: `https://stiltwalker.net/downloads/contract-pack-4f9a2c/`
   - `$29` Haunt Safety SOP Download Hub: `https://stiltwalker.net/downloads/haunt-sop-7e3b8d/`
-- **Performer Seeding & Concierge Engine Fixed:** Fixed schema mismatch in `scripts/concierge-outreach.js` (`buyerLeads` + `performerProspects`), scouted **16 real US stilt walker troupes/acts** across NYC, LA, Miami, Orlando, Chicago, Austin, Dallas, Las Vegas, Seattle, Denver, San Francisco, and Boston into `ops/grokbot-inbox.json`, and generated 16 personalized founding-performer outreach packets in `ops/outreach-queue.json`.
-- **Microsoft Ads Negative Keyword Pack Ready:** Created `ops/microsoft-ads-negatives.txt` (45 high-waste negatives like `banded stilt`, `houses on stilts`, `drywall repair`, `bucket stilts`, `diy`).
-- **Organic Google Ranking Verified:** Confirmed `stiltwalker.net` is already indexed and ranking on Google for US multi-city stilt walker hire queries.
+- **Performer Seeding & Concierge Engine Fixed:** Scouted **16 real US stilt walker troupes/acts** into `ops/grokbot-inbox.json` and generated 16 personalized founding-performer outreach packets in `ops/outreach-queue.json`.
 
-### Remaining External-Account Actions (Require Beau's Signed-In Browser / Accounts)
-1. **Activate FormSubmit Lead Emails (1-Click):** Submit one test quote on `https://stiltwalker.net/hire/#quote-form` (or wait for the next live lead) and click the 1-click activation link FormSubmit emails to `beaucarnes@gmail.com`. *(Optional upgrade: connect `beaucarnes/stiltwalker.net` to free Cloudflare Pages to use `functions/api/submit.js` + Cloudflare Web Analytics.)*
-2. **Paste Fulfillment URLs into Stripe Payment Links (2 mins):** In Stripe Dashboard -> Payment Links -> **After payment -> Don't show confirmation page -> Redirect to your website**:
+### Remaining External-Account Actions (Require Beau's Login/Info)
+1. **Stripe Payment Link Redirects (`acct_1RHX4JBRTVk7hxRF`):** `beaucarnes@gmail.com` Google SSO logged into a sandbox account without access to `acct_1RHX4JBRTVk7hxRF` (`Beau Media LLC`). Sign into your live Beau Media LLC Stripe account -> Payment Links -> **After payment -> Redirect**:
    - `$24` Contract Pack (`00wcN4eFabDzfJv4cKbo40b`) -> `https://stiltwalker.net/downloads/contract-pack-4f9a2c/`
    - `$29` Haunt SOP (`6oU4gyfJefTPdBn4cKbo40c`) -> `https://stiltwalker.net/downloads/haunt-sop-7e3b8d/`
-3. **Audit Microsoft Ads `#571985127`, GSC & Bing Webmaster Tools:**
-   - Sign into Microsoft Ads, review search terms/spend since Nov 25, and paste `ops/microsoft-ads-negatives.txt` into Negative Keywords.
-   - Sign into Google Search Console (`sc-domain:stiltwalker.net`) for impressions/queries, and click **Verify** in Bing Webmaster Tools (`msvalidate.01` + `BingSiteAuth.xml` are live).
-4. **Wire Real Affiliate IDs in `data/monetization.json`:** Replace placeholder `stiltwalkernet-20` with Beau's real Amazon Associates tag, plus real affiliate URLs for Thimble (Impact), Bark.com (Awin/FlexOffers), Next Insurance, and Etsy.
-5. **Paste Daily Routine Into Grok Bot:** Grok Bot (`v1.11.3`, signed in) has no local CLI/AppleScript API; paste the routine prompt from `ops/GROKBOT_PLAYBOOK.md` into Grok Bot's macOS UI to automate daily X/social scouting into `ops/grokbot-inbox.json`.
+2. **Amazon Associates & Affiliate Sign-Ups:** Checked `affiliate-program.amazon.com` in Chrome — your current Amazon login does not have an Associates account yet. Sign up for Amazon Associates (plus Thimble/Impact & Bark/Awin) and drop real IDs into `data/monetization.json`.
+3. **Unpause Microsoft Ads `#571985127`** once Stripe redirects & affiliate tags are live.
+4. **Paste Daily Routine Into Grok Bot:** Paste the routine prompt from `ops/GROKBOT_PLAYBOOK.md` into Grok Bot's macOS UI so it scouts X/social daily into `ops/grokbot-inbox.json`.
 
 ---
 
