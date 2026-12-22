@@ -19,7 +19,7 @@ Every run:
 2. Search X for ACTIVE STILT PERFORMERS & TROUPES posting clips or gig updates:
    - Tags/terms: #stiltwalker, #stilts, #horaloca, #circusperformer, #mirrorballsuit, #hauntactor
 3. Append any genuine new leads (with handle, post URL, city, and a helpful non-spammy reply draft) to:
-   /Users/beaucarnes/Documents/beauvideo/stiltwalker/ops/grokbot-inbox.json
+   /Users/fcc/stiltwalker/ops/grokbot-inbox.json
    - Buyer reply angle: Share our free Venue Ceiling Clearance & Rate Calculator (stiltwalker.net/calculator/) + direct 0%-fee quote form.
    - Performer reply angle: Invite them from fellow stilt walker Beau Carnes to claim their free 0%-commission city profile (stiltwalker.net/join/) + free Venue Safety Rider generator.
 4. Note any recurring questions people ask about drywall stilts, calf strap pain, bocking stilts, or haunt stilt safety under `trendingTopics` so Antigravity can publish a targeted SEO buyer guide on the next weekly build.

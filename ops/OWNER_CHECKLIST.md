@@ -7,11 +7,11 @@ Keep this file current. Check items off (`[x]`) as they are done, in order.
 - [x] **Stripe redirect — $24 Contract Pack** (`plink_1UZbeqBRTVk7hxRF6qd7Z1RE`, `buy.stripe.com/00wcN4eFabDzfJv4cKbo40b`) → `https://stiltwalker.net/downloads/contract-pack-4f9a2c/` — done & verified Dec 22, 2026
 - [x] **Stripe redirect — $29 Haunt SOP** (`plink_1UZbgsBRTVk7hxRFy0D9lgBW`, `buy.stripe.com/6oU4gyfJefTPdBn4cKbo40c`) → `https://stiltwalker.net/downloads/haunt-sop-7e3b8d/` — done & verified Dec 22, 2026
 - [x] **Amazon Associates** — existing account (Store ID `bcar08-20`). Dec 22, 2026: created tracking ID `stiltwalkernet-20` (matches `data/monetization.json`), added `https://stiltwalker.net` to the approved website list (not child-directed), and added the required "As an Amazon Associate I earn from qualifying purchases" disclosure to every page.
-- [ ] **Amazon tax interview** — Associates Central shows *"The primary account holder needs to finish filling out tax information"* (Account → View/Provide Tax Information). Beau must complete this himself (SSN/EIN); earnings are held until it's done.
+- [x] **Amazon US tax & payout info** — Verified Dec 22, 2026 on Store ID `bcar08-20`: **United States tax information is Complete** and bank payout (`Lake Michigan Credit Union ****433`) is active ("No further action required"). Only Canada (`0.00 CAD`) shows Incomplete, which does not block US `amazon.com` earnings.
 - [ ] **Thimble insurance affiliate** (via Impact, https://impact.com) — apply; swap real tracking link into `affiliates.thimbleInsuranceUrl`.
 - [ ] **Bark partner program** (via Awin, https://www.awin.com) — apply; swap real tracking link into `affiliates.barkBackfillUrl`.
-- [ ] **Restart Microsoft Ads campaign #571985127** (account `EffortlessInvoice.com (G107NA7A)`) at `$1.50/day` — only after Stripe redirects ✓ and Amazon tag is live. Then update `ops/budget-ledger.json` (allocation `$45.00`, status `active`) and `HANDOFF.md`.
-- [ ] **Grok Bot daily routine** — on Beau's Mac (app is not installed on the `fcc` machine), paste the routine from `ops/GROKBOT_PLAYBOOK.md` into Grok Bot.
+- [x] **Restart Microsoft Ads campaign #571985127** (account `EffortlessInvoice.com (G107NA7A)`) at `$1.50/day` — done & verified Dec 22, 2026 (EffortlessInvoice campaign left paused). Updated `ops/budget-ledger.json` (`$46.25/mo` allocated, `$3.75/mo` reserve) and `HANDOFF.md`.
+- [x] **Grok Bot daily routine** — Beau ran the playbook prompt in `/Applications/Grok Bot.app` on Dec 22, 2026. Updated `ops/GROKBOT_PLAYBOOK.md` path to `/Users/fcc/stiltwalker/ops/grokbot-inbox.json` for this Mac (verify next scheduled run writes to this path).
 
 ## After launch
 

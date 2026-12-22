@@ -1,7 +1,7 @@
 {
   "monthlyCapUsd": 50.0,
-  "currentPhase": "Phase 1B: Microsoft Ads PAUSED during QA; Organic SEO (GSC 34 indexed, Bing Verified) + Tested Google Forms Lead Capture",
-  "currentMonthAllocatedUsd": 1.25,
+  "currentPhase": "Phase 1C: Microsoft Ads LIVE ($1.50/day) + Stripe Redirects & Amazon US Verified + Organic SEO (GSC 34 indexed, Bing Verified)",
+  "currentMonthAllocatedUsd": 46.25,
   "currentMonthRevenueUsd": 0.0,
   "allocations": [
     {
@@ -18,15 +18,15 @@
     },
     {
       "item": "Microsoft Advertising Search Campaign #571985127 ($1.50/day • $0.65 Max CPC)",
-      "monthlyCostUsd": 0.0,
-      "status": "paused",
-      "notes": "PAUSED Dec 22, 2026 per Beau until all funnels are verified. 45 negative keywords added (birds, houses on stilts, drywall repair, DIY)."
+      "monthlyCostUsd": 45.0,
+      "status": "active",
+      "notes": "RE-ENABLED Dec 22, 2026 after Stripe redirects and Amazon Associates (tag + US tax + bank payout + disclosure) verified live. 45 negative keywords active."
     },
     {
       "item": "Unallocated Budget Reserve",
-      "monthlyCostUsd": 48.75,
+      "monthlyCostUsd": 3.75,
       "status": "reserve",
-      "notes": "Available inside the $50.00/month cap when ready to unpause Microsoft Ads."
+      "notes": "Remaining buffer inside the strict $50.00/month cap."
     }
   ],
   "revenueStreams": {
