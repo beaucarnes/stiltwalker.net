@@ -32,7 +32,7 @@ All monetization URLs are centralized in `data/monetization.json`:
    - Selecting *"Not yet"* on the `$1M+ COI` dropdown during performer onboarding reveals an inline **Thimble** instant quote banner (`~$30/qualified lead` via Impact) alongside **Insurance Canopy** (`$199/yr`) and **Next Insurance**.
 3. **Practitioner Stilt Gear & Costume Affiliates (`/gear/...`):**
    - 4 buyer guides in `data/gear-guides.json` covering drywall/performance stilts (SurPro, Dura-Stilts), 4" comfort straps, circus peg/jumping stilts, and Mirror Man / LED wings.
-   - Configured with Amazon Associates tag (`stiltwalkernet-20` — placeholder until Beau swaps in his real tag) plus Etsy, Renegade Juggling, and Stilts.com links.
+   - Configured with Amazon Associates tracking ID (`stiltwalkernet-20`, live under Store ID `bcar08-20`) plus Etsy, Renegade Juggling, and Stilts.com links.
 4. **High-Margin Digital Toolkits (`/contract-rider/`):**
    - Free interactive Venue Safety Rider generator captures performer emails and upsells two completed deliverables stored in `ops/digital-products/`:
      - **Pro Stilt Walker Contract, Waiver & Safety Rider Pack (`$24`):** `https://buy.stripe.com/00wcN4eFabDzfJv4cKbo40b` (`ops/digital-products/pro-stilt-contract-pack.md`)
@@ -69,7 +69,7 @@ All monetization URLs are centralized in `data/monetization.json`:
 ### Remaining External-Account Actions (Require Beau's Login/Info)
 > Live tracking list: **`ops/OWNER_CHECKLIST.md`**
 1. ~~**Stripe Payment Link Redirects**~~ — **DONE Dec 22, 2026.** `$24` Contract Pack -> `/downloads/contract-pack-4f9a2c/`, `$29` Haunt SOP -> `/downloads/haunt-sop-7e3b8d/` (verified in the live Beau Media LLC dashboard).
-2. **Amazon Associates & Affiliate Sign-Ups:** Checked `affiliate-program.amazon.com` in Chrome — your current Amazon login does not have an Associates account yet. Sign up for Amazon Associates (plus Thimble/Impact & Bark/Awin) and drop real IDs into `data/monetization.json`.
+2. ~~**Amazon Associates**~~ — **DONE Dec 22, 2026** on existing account `bcar08-20`: tracking ID `stiltwalkernet-20` created, `stiltwalker.net` added to site list, Amazon disclosure added sitewide. **Still needed:** Beau completes the Amazon tax interview; Thimble (Impact) and Bark (Awin) applications.
 3. **Unpause Microsoft Ads `#571985127`** once Stripe redirects & affiliate tags are live.
 4. **Paste Daily Routine Into Grok Bot:** Paste the routine prompt from `ops/GROKBOT_PLAYBOOK.md` into Grok Bot's macOS UI so it scouts X/social daily into `ops/grokbot-inbox.json`.
 

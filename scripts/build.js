@@ -166,7 +166,7 @@ function renderLayout({ title, description, route, activeNav, schemaJson, bodyHt
             Founded by experienced stilt walker ${esc(config.founder.name)}. Helping event planners book safe, insured stilt acts—and helping performers &amp; builders choose reliable gear.
           </p>
           <p style="margin:0;font-size:0.8rem;opacity:0.8;">
-            Reader-supported: When you buy gear or insurance via links on our site, we may earn an affiliate commission at zero extra cost to you.
+            Reader-supported: When you buy gear or insurance via links on our site, we may earn an affiliate commission at zero extra cost to you. As an Amazon Associate I earn from qualifying purchases.
           </p>
         </div>
         <div>
@@ -1042,7 +1042,7 @@ function buildGearPages() {
         <p style="margin:0;font-size:0.86rem;color:var(--text-light-muted);">
           By <strong>${esc(config.founder.name)}</strong> (${esc(
       config.founder.title
-    )}) • Affiliate disclosure: Links below may earn a small commission at zero extra cost to you.
+    )}) • Affiliate disclosure: Links below may earn a small commission at zero extra cost to you. As an Amazon Associate I earn from qualifying purchases.
         </p>
       </div>
     </section>
