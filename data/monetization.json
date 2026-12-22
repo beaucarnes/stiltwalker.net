@@ -6,6 +6,12 @@
     "tagline": "America's Stilt Walker Directory, Gear Lab & Performer Toolkit",
     "contactEmail": "beau@stiltwalker.net",
     "domainExpiryDate": "2027-12-04",
+    "leadCapture": {
+      "primaryEndpoint": "/api/submit",
+      "fallbackEndpoint": "https://formsubmit.co/ajax/beaucarnes@gmail.com",
+      "fallbackProvider": "formsubmit",
+      "notifyEmail": "beaucarnes@gmail.com"
+    },
     "analytics": {
       "cloudflareBeaconToken": "",
       "ga4MeasurementId": "",
@@ -74,14 +80,18 @@
       "name": "Pro Stilt Walker Contract, Liability Waiver & Venue Safety Rider Pack",
       "price": 24,
       "checkoutUrl": "https://buy.stripe.com/00wcN4eFabDzfJv4cKbo40b",
-      "stripePaymentLink": "https://buy.stripe.com/00wcN4eFabDzfJv4cKbo40b"
+      "stripePaymentLink": "https://buy.stripe.com/00wcN4eFabDzfJv4cKbo40b",
+      "fulfillmentPath": "/downloads/contract-pack-4f9a2c/",
+      "fulfillmentUrl": "https://stiltwalker.net/downloads/contract-pack-4f9a2c/"
     },
     "hauntSafetySop": {
       "name": "Haunted Attraction Stilt Actor Fall-Protocol & Pre-Shift Inspection SOP",
       "priceActor": 29,
       "priceVenue": 99,
       "checkoutUrl": "https://buy.stripe.com/6oU4gyfJefTPdBn4cKbo40c",
-      "stripePaymentLink": "https://buy.stripe.com/6oU4gyfJefTPdBn4cKbo40c"
+      "stripePaymentLink": "https://buy.stripe.com/6oU4gyfJefTPdBn4cKbo40c",
+      "fulfillmentPath": "/downloads/haunt-sop-7e3b8d/",
+      "fulfillmentUrl": "https://stiltwalker.net/downloads/haunt-sop-7e3b8d/"
     }
   }
 }

@@ -1,7 +1,156 @@
 {
-  "lastUpdated": "2026-11-06T12:25:00-05:00",
-  "instructions": "Grok Bot writes discovered X/social event buyer leads and stilt performer prospects here so Antigravity can generate city content, outreach drafts, and conversion updates.",
+  "lastUpdated": "2026-12-22T11:08:00-05:00",
+  "instructions": "Grok Bot (and web scouting runs) writes discovered X/social event buyer leads and stilt performer prospects here so Antigravity can generate city content, outreach drafts, and conversion updates.",
   "buyerLeads": [],
-  "performerProspects": [],
-  "trendingTopics": []
+  "performerProspects": [
+    {
+      "name": "Magical Memories Entertainment",
+      "city": "New York, NY",
+      "website": "https://mme123.com",
+      "email": "Info@mme123.com",
+      "specialties": "LED stilt walkers, corporate events, weddings & circus talent",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Pantaloon Productions",
+      "city": "New York, NY / Los Angeles, CA / Miami, FL",
+      "website": "https://www.pantaloonproductions.com",
+      "email": "",
+      "specialties": "Custom-costumed roaming character stilt walkers & steampunk festival acts",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Clowning Around & Celebration Authority",
+      "city": "Chicago, IL",
+      "website": "https://www.celebrationauthority.com",
+      "email": "",
+      "specialties": "Stilt walkers, jugglers & themed event entertainers for trade shows and festivals",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "The Actors Gymnasium",
+      "city": "Chicago, IL",
+      "website": "https://www.actorsgymnasium.org",
+      "email": "",
+      "specialties": "Circus stilt walkers & aerialists for Midwest galas and festivals",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Black & Wine Events (La Hora Loca Show)",
+      "city": "Miami, FL",
+      "website": "https://horalocashow.com",
+      "email": "",
+      "specialties": "Hora Loca stilt walkers, LED robots & percussionists",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Hora Loca Entertainments",
+      "city": "Miami, FL",
+      "website": "https://horalocaentertainments.com",
+      "email": "",
+      "specialties": "Hora Loca stilt walkers, mirror couples & themed Vegas showgirl stilt acts",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "My Hora Loca Entertainment",
+      "city": "Miami, FL / Orlando, FL",
+      "website": "https://myhoraloca.com",
+      "email": "",
+      "specialties": "Immersive theme-based stilt walker & Hora Loca productions",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "All Stars Dance Entertainment",
+      "city": "Orlando, FL",
+      "website": "https://www.allstarsdanceent.com",
+      "email": "",
+      "specialties": "Orlando La Hora Loca stilt walkers, LED robots & corporate shows",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "The Miami Events",
+      "city": "Miami, FL",
+      "website": "https://themiamievents.com",
+      "email": "",
+      "specialties": "South Florida stilt walkers, LED acts & wedding Hora Loca",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "DFNTLY Entertainment",
+      "city": "Dallas, TX",
+      "website": "https://dfntlyent.com",
+      "email": "",
+      "specialties": "Texas stilt walkers & full-production Hora Loca lineups",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Keep Stilt Walking",
+      "city": "Las Vegas, NV / Atlanta, GA / Dallas, TX",
+      "website": "https://keepstiltwalking.com",
+      "email": "",
+      "specialties": "Dedicated stilt walking troupes for corporate conventions & festivals",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Sparkles Funtainment",
+      "city": "Austin, TX",
+      "website": "https://www.sparklesfuntainment.com",
+      "email": "info@sparklesfuntainment.com",
+      "specialties": "Austin stilt walking & corporate/party character entertainment",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "The Cabiri",
+      "city": "Seattle, WA",
+      "website": "https://www.cabiri.org",
+      "email": "",
+      "specialties": "Mythological costumed stilt walkers, aerialists & gala productions",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Stretch (Stiltwalker.com)",
+      "city": "Denver, CO",
+      "website": "https://stiltwalker.com",
+      "email": "stretch@stiltwalker.com",
+      "specialties": "Veteran independent stilt walker, giant puppets & strolling characters",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Catalyst Arts Entertainment",
+      "city": "San Francisco, CA",
+      "website": "https://catalystarts.com",
+      "email": "",
+      "specialties": "Insured Bay Area costumed stilt walkers & cirque-style roaming acts",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    },
+    {
+      "name": "Cirque de Light",
+      "city": "Boston, MA",
+      "website": "https://www.cirquedelight.com",
+      "email": "",
+      "specialties": "New England stilt walkers, LED robotics & circus fire/variety acts",
+      "source": "web_scout_2026-12-22",
+      "status": "new"
+    }
+  ],
+  "trendingTopics": [
+    "Hora Loca LED stilt walkers & mirror couples for weddings in Miami/Orlando/Texas",
+    "Drywall stilt 4-inch comfort strap upgrades for haunt & festival stamina",
+    "Indoor venue ceiling clearance minimums (10.5 ft vs 12 ft) for corporate galas"
+  ]
 }

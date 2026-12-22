@@ -1,6 +1,279 @@
 {
-  "updatedAt": "2026-12-22T15:50:21.904Z",
-  "packets": [],
+  "updatedAt": "2026-12-22T16:05:42.830Z",
+  "packets": [
+    {
+      "id": "invite_1797955542830_gryxp",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "New York, NY",
+      "prospect": {
+        "name": "Magical Memories Entertainment",
+        "handle": "",
+        "website": "https://mme123.com",
+        "email": "Info@mme123.com",
+        "specialties": "LED stilt walkers, corporate events, weddings & circus talent"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Magical Memories Entertainment on StiltWalker.net",
+      "emailBody": "Hi Magical Memories Entertainment,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in New York, NY contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in New York, NY right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in New York, NY with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Magical Memories Entertainment! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your New York, NY act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_udmpk",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "New York, NY / Los Angeles, CA / Miami, FL",
+      "prospect": {
+        "name": "Pantaloon Productions",
+        "handle": "",
+        "website": "https://www.pantaloonproductions.com",
+        "email": "",
+        "specialties": "Custom-costumed roaming character stilt walkers & steampunk festival acts"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Pantaloon Productions on StiltWalker.net",
+      "emailBody": "Hi Pantaloon Productions,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in New York, NY / Los Angeles, CA / Miami, FL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in New York, NY / Los Angeles, CA / Miami, FL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in New York, NY / Los Angeles, CA / Miami, FL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Pantaloon Productions! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your New York, NY / Los Angeles, CA / Miami, FL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_27kxn",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Chicago, IL",
+      "prospect": {
+        "name": "Clowning Around & Celebration Authority",
+        "handle": "",
+        "website": "https://www.celebrationauthority.com",
+        "email": "",
+        "specialties": "Stilt walkers, jugglers & themed event entertainers for trade shows and festivals"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Clowning Around & Celebration Authority on StiltWalker.net",
+      "emailBody": "Hi Clowning Around & Celebration Authority,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Chicago, IL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Chicago, IL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Chicago, IL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Clowning Around & Celebration Authority! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Chicago, IL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_tf18f",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Chicago, IL",
+      "prospect": {
+        "name": "The Actors Gymnasium",
+        "handle": "",
+        "website": "https://www.actorsgymnasium.org",
+        "email": "",
+        "specialties": "Circus stilt walkers & aerialists for Midwest galas and festivals"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for The Actors Gymnasium on StiltWalker.net",
+      "emailBody": "Hi The Actors Gymnasium,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Chicago, IL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Chicago, IL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Chicago, IL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey The Actors Gymnasium! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Chicago, IL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_9l6z3",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Miami, FL",
+      "prospect": {
+        "name": "Black & Wine Events (La Hora Loca Show)",
+        "handle": "",
+        "website": "https://horalocashow.com",
+        "email": "",
+        "specialties": "Hora Loca stilt walkers, LED robots & percussionists"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Black & Wine Events (La Hora Loca Show) on StiltWalker.net",
+      "emailBody": "Hi Black & Wine Events (La Hora Loca Show),\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Miami, FL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Miami, FL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Miami, FL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Black & Wine Events (La Hora Loca Show)! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Miami, FL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_65sxy",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Miami, FL",
+      "prospect": {
+        "name": "Hora Loca Entertainments",
+        "handle": "",
+        "website": "https://horalocaentertainments.com",
+        "email": "",
+        "specialties": "Hora Loca stilt walkers, mirror couples & themed Vegas showgirl stilt acts"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Hora Loca Entertainments on StiltWalker.net",
+      "emailBody": "Hi Hora Loca Entertainments,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Miami, FL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Miami, FL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Miami, FL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Hora Loca Entertainments! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Miami, FL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_fxwnb",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Miami, FL / Orlando, FL",
+      "prospect": {
+        "name": "My Hora Loca Entertainment",
+        "handle": "",
+        "website": "https://myhoraloca.com",
+        "email": "",
+        "specialties": "Immersive theme-based stilt walker & Hora Loca productions"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for My Hora Loca Entertainment on StiltWalker.net",
+      "emailBody": "Hi My Hora Loca Entertainment,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Miami, FL / Orlando, FL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Miami, FL / Orlando, FL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Miami, FL / Orlando, FL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey My Hora Loca Entertainment! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Miami, FL / Orlando, FL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_zgn01",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Orlando, FL",
+      "prospect": {
+        "name": "All Stars Dance Entertainment",
+        "handle": "",
+        "website": "https://www.allstarsdanceent.com",
+        "email": "",
+        "specialties": "Orlando La Hora Loca stilt walkers, LED robots & corporate shows"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for All Stars Dance Entertainment on StiltWalker.net",
+      "emailBody": "Hi All Stars Dance Entertainment,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Orlando, FL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Orlando, FL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Orlando, FL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey All Stars Dance Entertainment! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Orlando, FL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_u9083",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Miami, FL",
+      "prospect": {
+        "name": "The Miami Events",
+        "handle": "",
+        "website": "https://themiamievents.com",
+        "email": "",
+        "specialties": "South Florida stilt walkers, LED acts & wedding Hora Loca"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for The Miami Events on StiltWalker.net",
+      "emailBody": "Hi The Miami Events,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Miami, FL contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Miami, FL right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Miami, FL with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey The Miami Events! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Miami, FL act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_nwht4",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Dallas, TX",
+      "prospect": {
+        "name": "DFNTLY Entertainment",
+        "handle": "",
+        "website": "https://dfntlyent.com",
+        "email": "",
+        "specialties": "Texas stilt walkers & full-production Hora Loca lineups"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for DFNTLY Entertainment on StiltWalker.net",
+      "emailBody": "Hi DFNTLY Entertainment,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Dallas, TX contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Dallas, TX right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Dallas, TX with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey DFNTLY Entertainment! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Dallas, TX act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_o9x97",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Las Vegas, NV / Atlanta, GA / Dallas, TX",
+      "prospect": {
+        "name": "Keep Stilt Walking",
+        "handle": "",
+        "website": "https://keepstiltwalking.com",
+        "email": "",
+        "specialties": "Dedicated stilt walking troupes for corporate conventions & festivals"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Keep Stilt Walking on StiltWalker.net",
+      "emailBody": "Hi Keep Stilt Walking,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Las Vegas, NV / Atlanta, GA / Dallas, TX contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Las Vegas, NV / Atlanta, GA / Dallas, TX right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Las Vegas, NV / Atlanta, GA / Dallas, TX with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Keep Stilt Walking! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Las Vegas, NV / Atlanta, GA / Dallas, TX act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_2zwvr",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Austin, TX",
+      "prospect": {
+        "name": "Sparkles Funtainment",
+        "handle": "",
+        "website": "https://www.sparklesfuntainment.com",
+        "email": "info@sparklesfuntainment.com",
+        "specialties": "Austin stilt walking & corporate/party character entertainment"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Sparkles Funtainment on StiltWalker.net",
+      "emailBody": "Hi Sparkles Funtainment,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Austin, TX contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Austin, TX right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Austin, TX with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Sparkles Funtainment! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Austin, TX act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_u3znl",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Seattle, WA",
+      "prospect": {
+        "name": "The Cabiri",
+        "handle": "",
+        "website": "https://www.cabiri.org",
+        "email": "",
+        "specialties": "Mythological costumed stilt walkers, aerialists & gala productions"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for The Cabiri on StiltWalker.net",
+      "emailBody": "Hi The Cabiri,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Seattle, WA contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Seattle, WA right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Seattle, WA with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey The Cabiri! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Seattle, WA act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_z4uzj",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Denver, CO",
+      "prospect": {
+        "name": "Stretch (Stiltwalker.com)",
+        "handle": "",
+        "website": "https://stiltwalker.com",
+        "email": "stretch@stiltwalker.com",
+        "specialties": "Veteran independent stilt walker, giant puppets & strolling characters"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Stretch (Stiltwalker.com) on StiltWalker.net",
+      "emailBody": "Hi Stretch (Stiltwalker.com),\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Denver, CO contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Denver, CO right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Denver, CO with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Stretch (Stiltwalker.com)! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Denver, CO act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_llhsf",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "San Francisco, CA",
+      "prospect": {
+        "name": "Catalyst Arts Entertainment",
+        "handle": "",
+        "website": "https://catalystarts.com",
+        "email": "",
+        "specialties": "Insured Bay Area costumed stilt walkers & cirque-style roaming acts"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Catalyst Arts Entertainment on StiltWalker.net",
+      "emailBody": "Hi Catalyst Arts Entertainment,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in San Francisco, CA contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in San Francisco, CA right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in San Francisco, CA with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Catalyst Arts Entertainment! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your San Francisco, CA act for free: https://stiltwalker.net/join/"
+    },
+    {
+      "id": "invite_1797955542830_p73m3",
+      "type": "performer_recruitment",
+      "createdAt": "2026-12-22T16:05:42.830Z",
+      "status": "ready_for_outreach",
+      "city": "Boston, MA",
+      "prospect": {
+        "name": "Cirque de Light",
+        "handle": "",
+        "website": "https://www.cirquedelight.com",
+        "email": "",
+        "specialties": "New England stilt walkers, LED robotics & circus fire/variety acts"
+      },
+      "subject": "Fellow Stilt Walker Here — Free 0%-Commission Listing for Cirque de Light on StiltWalker.net",
+      "emailBody": "Hi Cirque de Light,\n\nI'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).\n\nUnlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in Boston, MA contact you directly and you keep 100% of your gig pay.\n\nWe're seeding our founding roster in Boston, MA right now and would love to feature your act for free:\n• Claim your free 90-second profile: https://stiltwalker.net/join/\n• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/\n\nIf you ever want pinned #1 placement in Boston, MA with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.\n\nStay safe up there,\nBeau Carnes\nFounder, StiltWalker.net",
+      "dmBody": "Hey Cirque de Light! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your Boston, MA act for free: https://stiltwalker.net/join/"
+    }
+  ],
   "seedRosterCount": 7,
   "coveredMetros": 25
 }

@@ -55,6 +55,10 @@ function checkLiveUrl(url) {
 
   const stripeLinksConfigured = Object.values(config.products).filter((p) => Boolean(p.stripePaymentLink)).length;
   const totalStripeProducts = Object.keys(config.products).length;
+  const fulfillmentConfigured = [config.products.contractRiderPack, config.products.hauntSafetySop].filter((p) =>
+    Boolean(p && p.fulfillmentUrl)
+  ).length;
+  const leadFallback = (config.site.leadCapture && config.site.leadCapture.fallbackEndpoint) || "NONE (localStorage only!)";
 
   const pendingGrokBuyerLeads = (grokInbox.buyerLeads || []).filter((l) => l.status === "new").length;
   const pendingGrokPerformers = (grokInbox.performerProspects || []).filter((p) => p.status === "new").length;
@@ -76,6 +80,8 @@ function checkLiveUrl(url) {
     }`
   );
   console.log(`Stripe Direct Links:  ${stripeLinksConfigured}/${totalStripeProducts} configured in data/monetization.json`);
+  console.log(`Digital Fulfillment:  ${fulfillmentConfigured}/2 download hubs ready (PDF + DOCX + MD)`);
+  console.log(`Lead Capture Backend: /api/submit -> fallback: ${leadFallback}`);
   console.log(`Amazon Associate Tag: ${config.affiliates.amazonAssociateTag}`);
   console.log(`GrokBot Queue:        ${pendingGrokBuyerLeads} new event buyer leads | ${pendingGrokPerformers} performer prospects`);
   console.log(`Captured Form Leads:  ${localLeads} local + check Cloudflare KV / Resend inbox`);

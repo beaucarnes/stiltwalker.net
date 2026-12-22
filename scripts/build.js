@@ -60,16 +60,18 @@ function relativizeHtml(html, cleanRoute) {
   });
 }
 
-function writePage(routePath, html) {
+function writePage(routePath, html, options = {}) {
   const cleanRoute = routePath.replace(/^\/+|\/+$/g, "");
   const outFile = cleanRoute ? path.join(DIST, cleanRoute, "index.html") : path.join(DIST, "index.html");
   fs.mkdirSync(path.dirname(outFile), { recursive: true });
   fs.writeFileSync(outFile, relativizeHtml(html, cleanRoute), "utf8");
   const canonicalUrl = cleanRoute ? `${config.site.url}/${cleanRoute}/` : `${config.site.url}/`;
-  builtUrls.push(canonicalUrl);
+  if (!options.excludeFromSitemap) {
+    builtUrls.push(canonicalUrl);
+  }
 }
 
-function renderLayout({ title, description, route, activeNav, schemaJson, bodyHtml }) {
+function renderLayout({ title, description, route, activeNav, schemaJson, bodyHtml, noindex = false }) {
   const cleanRoute = route.replace(/^\/+|\/+$/g, "");
   const canonical = cleanRoute ? `${config.site.url}/${cleanRoute}/` : `${config.site.url}/`;
   const analyticsSnippet = config.site.analytics.cloudflareBeaconToken
@@ -77,6 +79,16 @@ function renderLayout({ title, description, route, activeNav, schemaJson, bodyHt
         config.site.analytics.cloudflareBeaconToken
       )}"}'></script>`
     : "";
+  const publicClientConfig = {
+    leadCapture: {
+      primaryEndpoint: (config.site.leadCapture && config.site.leadCapture.primaryEndpoint) || "/api/submit",
+      fallbackEndpoint: (config.site.leadCapture && config.site.leadCapture.fallbackEndpoint) || ""
+    },
+    stripe: {
+      featuredProMonthly: config.products.featuredProMonthly.stripePaymentLink || "",
+      featuredProAnnual: config.products.featuredProAnnual.stripePaymentLink || ""
+    }
+  };
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -85,6 +97,7 @@ function renderLayout({ title, description, route, activeNav, schemaJson, bodyHt
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}" />
+  ${noindex ? `<meta name="robots" content="noindex, nofollow" />` : ""}
   <link rel="canonical" href="${esc(canonical)}" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="${esc(title)}" />
@@ -189,6 +202,7 @@ function renderLayout({ title, description, route, activeNav, schemaJson, bodyHt
     </div>
   </footer>
 
+  <script>window.__STILTWALKER_CONFIG__ = ${JSON.stringify(publicClientConfig)};</script>
   <script src="/js/app.js"></script>
 </body>
 </html>`;
@@ -1595,6 +1609,128 @@ function buildJoinPage() {
 }
 
 // ============================================================================
+// DIGITAL PRODUCT FULFILLMENT PAGES (UNLISTED / NOINDEX)
+// ============================================================================
+function buildFulfillmentPages() {
+  const packs = [
+    {
+      route: config.products.contractRiderPack.fulfillmentPath || "/downloads/contract-pack-4f9a2c/",
+      title: "Download: Pro Stilt Walker Contract, Waiver & Safety Rider Pack | StiltWalker.net",
+      badge: "Purchase Confirmed • Instant Download",
+      heading: "Pro Stilt Walker Contract, Liability Waiver & Safety Rider Pack",
+      summary:
+        "Thank you for supporting StiltWalker.net! Download your editable Word (.docx) templates, print-ready PDF, and plain Markdown source below. Bookmark this page for future access.",
+      files: [
+        {
+          label: "Download Print-Ready PDF (.pdf)",
+          href: `${config.products.contractRiderPack.fulfillmentPath || "/downloads/contract-pack-4f9a2c/"}StiltWalker-Pro-Contract-Rider-Pack.pdf`,
+          style: "btn-gold"
+        },
+        {
+          label: "Download Editable Word Doc (.docx)",
+          href: `${config.products.contractRiderPack.fulfillmentPath || "/downloads/contract-pack-4f9a2c/"}StiltWalker-Pro-Contract-Rider-Pack.docx`,
+          style: "btn-dark"
+        },
+        {
+          label: "Download Markdown Source (.md)",
+          href: `${config.products.contractRiderPack.fulfillmentPath || "/downloads/contract-pack-4f9a2c/"}StiltWalker-Pro-Contract-Rider-Pack.md`,
+          style: "btn-outline-dark"
+        }
+      ],
+      included: [
+        "Document 1: Master Stilt Performance Services Agreement (with 50% non-refundable retainer & weather cutoff clauses)",
+        "Document 2: Complete 14-Point Pre-Show Hardware & Wardrobe Safety Inspection Checklist",
+        "Document 3: Mutual Liability Waiver, Crowd-Interference Clause & Additional Insured COI Addendum",
+        "Document 4: One-Page Venue Site-Walk & Ceiling Clearance Spec Sheet (ready to email clients 7 days before show)"
+      ]
+    },
+    {
+      route: config.products.hauntSafetySop.fulfillmentPath || "/downloads/haunt-sop-7e3b8d/",
+      title: "Download: Haunted Attraction Stilt Actor Safety & Fall Protocol SOP | StiltWalker.net",
+      badge: "Purchase Confirmed • Instant Download",
+      heading: "Haunted Attraction Stilt Actor Safety, Fog Traction & Controlled Fall SOP",
+      summary:
+        "Thank you for supporting StiltWalker.net! Download your printable Haunt SOP manual, editable Word (.docx) copy for your venue binder, and nightly supervisor hardware logs below.",
+      files: [
+        {
+          label: "Download Print-Ready PDF (.pdf)",
+          href: `${config.products.hauntSafetySop.fulfillmentPath || "/downloads/haunt-sop-7e3b8d/"}StiltWalker-Haunt-Stilt-Safety-SOP.pdf`,
+          style: "btn-gold"
+        },
+        {
+          label: "Download Editable Word Doc (.docx)",
+          href: `${config.products.hauntSafetySop.fulfillmentPath || "/downloads/haunt-sop-7e3b8d/"}StiltWalker-Haunt-Stilt-Safety-SOP.docx`,
+          style: "btn-dark"
+        },
+        {
+          label: "Download Markdown Source (.md)",
+          href: `${config.products.hauntSafetySop.fulfillmentPath || "/downloads/haunt-sop-7e3b8d/"}StiltWalker-Haunt-Stilt-Safety-SOP.md`,
+          style: "btn-outline-dark"
+        }
+      ],
+      included: [
+        "Section 1: Four Compounding Hazards of Haunt Stilt Work (Fog, Strobe, Startled Patrons, Heavy Costumes)",
+        "Section 2: Controlled Knee-Tuck Fall Progression & Mandatory Pre-Season Mat Drills",
+        "Section 3: Haunt Zone Design Rules, UV Lane Marking & Surface Fog-Traction Matrix",
+        "Section 4: Emergency Egress, Rapid 45-Second Un-Strapping & Stop-Work Protocol",
+        "Section 5: Printable Nightly Haunt Supervisor Pre-Shift Hardware & PPE Sign-Off Log"
+      ]
+    }
+  ];
+
+  for (const pack of packs) {
+    const body = `
+    <section class="hero" style="padding:3.5rem 0 2.5rem;">
+      <div class="container" style="max-width:860px;">
+        <span class="badge" style="margin-bottom:0.85rem;">${esc(pack.badge)}</span>
+        <h1 style="margin:0 0 0.85rem;font-size:clamp(1.75rem,3.4vw,2.5rem);">${esc(pack.heading)}</h1>
+        <p style="margin:0;color:var(--text-light-muted);font-size:1.02rem;max-width:66ch;">${esc(pack.summary)}</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container" style="max-width:860px;">
+        <div class="card" style="margin-bottom:1.75rem;">
+          <h2 style="margin:0 0 1rem;font-size:1.35rem;">Your Download Files</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.5rem;">
+            ${pack.files
+              .map((f) => `<a href="${esc(f.href)}" download class="btn ${f.style}">${esc(f.label)}</a>`)
+              .join("\n            ")}
+          </div>
+          <h3 style="margin:0 0 0.65rem;font-size:1.05rem;">What's Included in This Pack</h3>
+          <ul style="margin:0;padding-left:1.25rem;display:grid;gap:0.45rem;font-size:0.94rem;color:var(--text-muted);">
+            ${pack.included.map((item) => `<li>${esc(item)}</li>`).join("\n            ")}
+          </ul>
+        </div>
+        <div class="card" style="border:2px solid var(--gold);background:#fffdf7;">
+          <h3 style="margin:0 0 0.45rem;font-size:1.2rem;">Want Direct 0%-Commission Stilt Bookings in Your City?</h3>
+          <p style="margin:0 0 1rem;font-size:0.92rem;color:var(--text-muted);">
+            Claim your free verified listing on StiltWalker.net—or upgrade to Featured Pro ($19/mo) for pinned #1 city placement and 24-hour priority quote routing.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="/join/" class="btn btn-gold btn-sm">Claim Free Performer Profile →</a>
+            <a href="mailto:${esc(config.site.contactEmail)}?subject=Digital%20Pack%20Support" class="btn btn-outline-dark btn-sm">Need Help? Email Beau</a>
+          </div>
+        </div>
+      </div>
+    </section>`;
+
+    writePage(
+      pack.route,
+      renderLayout({
+        title: pack.title,
+        description: pack.summary,
+        route: pack.route,
+        activeNav: "rider",
+        schemaJson: null,
+        bodyHtml: body,
+        noindex: true
+      }),
+      { excludeFromSitemap: true }
+    );
+  }
+}
+
+// ============================================================================
 // RUN BUILD
 // ============================================================================
 fs.rmSync(DIST, { recursive: true, force: true });
@@ -1608,6 +1744,7 @@ buildInsurancePage();
 buildCalculatorPage();
 buildContractRiderPage();
 buildJoinPage();
+buildFulfillmentPages();
 
 // Write sitemap.xml
 const today = new Date().toISOString().split("T")[0];
@@ -1630,6 +1767,7 @@ fs.writeFileSync(path.join(DIST, "sitemap.xml"), sitemapXml, "utf8");
 // Write robots.txt
 const robotsTxt = `User-agent: *
 Allow: /
+Disallow: /downloads/
 Sitemap: ${config.site.url}/sitemap.xml
 `;
 fs.writeFileSync(path.join(DIST, "robots.txt"), robotsTxt, "utf8");

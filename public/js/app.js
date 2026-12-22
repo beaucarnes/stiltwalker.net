@@ -306,15 +306,48 @@
       payload.pageUrl = window.location.href;
       payload.submittedAt = new Date().toISOString();
 
+      const swCfg = window.__STILTWALKER_CONFIG__ || {};
+      const primaryEndpoint = (swCfg.leadCapture && swCfg.leadCapture.primaryEndpoint) || "/api/submit";
+      const fallbackEndpoint = (swCfg.leadCapture && swCfg.leadCapture.fallbackEndpoint) || "";
+
+      let delivered = false;
       try {
-        const res = await fetch("/api/submit", {
+        const res = await fetch(primaryEndpoint, {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify(payload)
         });
-        if (!res.ok) throw new Error("Fallback local capture");
+        if (res.ok) delivered = true;
       } catch (_) {
-        // Store locally as backup if static preview without worker
+        // Primary /api/submit unavailable on static GitHub Pages; try serverless email fallback
+      }
+
+      if (!delivered && fallbackEndpoint) {
+        try {
+          const subjectMap = {
+            quote: `[StiltWalker.net] New Quote Lead — ${payload.city || "US"} (${payload.eventType || "Event"})`,
+            performer: `[StiltWalker.net] New Performer Signup — ${payload.stageName || payload.name || "Artist"} (${payload.city || "US"})`,
+            rider_magnet: `[StiltWalker.net] New Safety Rider Lead — ${payload.email || "Performer"}`
+          };
+          const fallbackPayload = Object.assign({}, payload, {
+            _subject: subjectMap[payload.formType] || `[StiltWalker.net] New Submission (${payload.formType || "form"})`,
+            _template: "table",
+            _captcha: "false"
+          });
+          if (payload.email) fallbackPayload._replyto = payload.email;
+          const fbRes = await fetch(fallbackEndpoint, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify(fallbackPayload)
+          });
+          if (fbRes.ok) delivered = true;
+        } catch (_) {
+          // Offline / network blocked fallback
+        }
+      }
+
+      if (!delivered) {
+        // Store locally as last-resort backup
         const saved = JSON.parse(localStorage.getItem("stiltwalker_submissions") || "[]");
         saved.push(payload);
         localStorage.setItem("stiltwalker_submissions", JSON.stringify(saved));

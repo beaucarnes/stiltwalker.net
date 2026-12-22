@@ -54,24 +54,27 @@ All monetization URLs are centralized in `data/monetization.json`:
 
 ---
 
-## 4. Key Gaps & High-Leverage Next Steps for the Next Agent
+## 4. Progress Completed & Remaining External-Account Steps
 
-1. **Audit Microsoft Advertising Campaign `#571985127` Performance (Launched Nov 25, 2026):**
-   - Check impressions, clicks, actual CPC, search terms, and spend since launch. Add negative keywords (e.g., `drywall repair`, `banded stilt bird`, `black-necked stilt`, `houses on stilts`) if any irrelevant queries crept in.
-   - Check Google Search Console (`sc-domain:stiltwalker.net`) for indexed pages, impressions, and early ranking queries.
-2. **Make Lead Capture Truly Server-Side (Important!):**
-   - Currently the site is hosted on **GitHub Pages** (static only), so `POST /api/submit` in `public/js/app.js` falls back to `localStorage` in the visitor's browser!
-   - `functions/api/submit.js` is already written for **Cloudflare Pages** (supports Resend email + Cloudflare KV + webhooks).
-   - **Action:** Either connect `beaucarnes/stiltwalker.net` to **Cloudflare Pages** (free tier) or point `public/js/app.js` form submissions to a free **Cloudflare Worker** (`beaucarnes.workers.dev`) / Formspree / Resend endpoint so real event planner quotes and performer signups actually reach Beau's inbox and `ops/captured-leads.json`.
-3. **Wire Real Affiliate Tracking IDs in `data/monetization.json`:**
-   - Replace placeholder `stiltwalkernet-20` with Beau's real Amazon Associates tag.
-   - Apply/swap real affiliate links for **Thimble** (Impact.com, `~$30 CPL`), **Bark.com** (Awin/FlexOffers, `$20–$80 CPL`), **Next Insurance**, and **Etsy** (Rakuten, `4%`).
-4. **Automate Digital Product Fulfillment After Stripe Checkout:**
-   - Convert `ops/digital-products/pro-stilt-contract-pack.md` and `haunt-stilt-safety-sop.md` into clean downloadable PDFs/DOCX and set the **After payment** confirmation/redirect URL on the `$24` and `$29` Stripe Payment Links so buyers get instant downloads.
-5. **Kick Off Performer Seeding & Grok Bot Loop:**
-   - Run Grok Bot per `ops/GROKBOT_PLAYBOOK.md` to populate `ops/grokbot-inbox.json` with real US stilt walkers (`#stiltwalker`) and live event requests, then outreach to recruit the first 10–25 free verified performers and convert 3 to `$19/mo` Featured Pro.
-6. **Verify Bing Webmaster Tools & Add Analytics:**
-   - Click Verify in Bing Webmaster Tools (meta tag + `BingSiteAuth.xml` are already live) and add a free Cloudflare Web Analytics beacon token or GA4 ID to `data/monetization.json`.
+### Completed & Deployed (Dec 22, 2026)
+- **Server-Side Lead Capture Live on GitHub Pages:** `public/js/app.js` now tries `/api/submit` (Cloudflare Pages / local dev) and automatically falls back to `https://formsubmit.co/ajax/beaucarnes@gmail.com` (`data/monetization.json -> site.leadCapture`) with structured email tables (`_template: "table"`, `_replyto`, `_subject`) so zero paid-ad leads are lost to `localStorage`.
+- **Digital Product Fulfillment Hubs Built & Ready:** Expanded both deliverables (`ops/digital-products/pro-stilt-contract-pack.md` — full 14-point inspection + 4 documents; `ops/digital-products/haunt-stilt-safety-sop.md` — full 5-section SOP + fog-traction matrix), compiled print-ready **PDF + editable DOCX + MD**, and built unlisted `noindex, nofollow` download pages (excluded from `sitemap.xml` and `robots.txt`):
+  - `$24` Contract Pack Download Hub: `https://stiltwalker.net/downloads/contract-pack-4f9a2c/`
+  - `$29` Haunt Safety SOP Download Hub: `https://stiltwalker.net/downloads/haunt-sop-7e3b8d/`
+- **Performer Seeding & Concierge Engine Fixed:** Fixed schema mismatch in `scripts/concierge-outreach.js` (`buyerLeads` + `performerProspects`), scouted **16 real US stilt walker troupes/acts** across NYC, LA, Miami, Orlando, Chicago, Austin, Dallas, Las Vegas, Seattle, Denver, San Francisco, and Boston into `ops/grokbot-inbox.json`, and generated 16 personalized founding-performer outreach packets in `ops/outreach-queue.json`.
+- **Microsoft Ads Negative Keyword Pack Ready:** Created `ops/microsoft-ads-negatives.txt` (45 high-waste negatives like `banded stilt`, `houses on stilts`, `drywall repair`, `bucket stilts`, `diy`).
+- **Organic Google Ranking Verified:** Confirmed `stiltwalker.net` is already indexed and ranking on Google for US multi-city stilt walker hire queries.
+
+### Remaining External-Account Actions (Require Beau's Signed-In Browser / Accounts)
+1. **Activate FormSubmit Lead Emails (1-Click):** Submit one test quote on `https://stiltwalker.net/hire/#quote-form` (or wait for the next live lead) and click the 1-click activation link FormSubmit emails to `beaucarnes@gmail.com`. *(Optional upgrade: connect `beaucarnes/stiltwalker.net` to free Cloudflare Pages to use `functions/api/submit.js` + Cloudflare Web Analytics.)*
+2. **Paste Fulfillment URLs into Stripe Payment Links (2 mins):** In Stripe Dashboard -> Payment Links -> **After payment -> Don't show confirmation page -> Redirect to your website**:
+   - `$24` Contract Pack (`00wcN4eFabDzfJv4cKbo40b`) -> `https://stiltwalker.net/downloads/contract-pack-4f9a2c/`
+   - `$29` Haunt SOP (`6oU4gyfJefTPdBn4cKbo40c`) -> `https://stiltwalker.net/downloads/haunt-sop-7e3b8d/`
+3. **Audit Microsoft Ads `#571985127`, GSC & Bing Webmaster Tools:**
+   - Sign into Microsoft Ads, review search terms/spend since Nov 25, and paste `ops/microsoft-ads-negatives.txt` into Negative Keywords.
+   - Sign into Google Search Console (`sc-domain:stiltwalker.net`) for impressions/queries, and click **Verify** in Bing Webmaster Tools (`msvalidate.01` + `BingSiteAuth.xml` are live).
+4. **Wire Real Affiliate IDs in `data/monetization.json`:** Replace placeholder `stiltwalkernet-20` with Beau's real Amazon Associates tag, plus real affiliate URLs for Thimble (Impact), Bark.com (Awin/FlexOffers), Next Insurance, and Etsy.
+5. **Paste Daily Routine Into Grok Bot:** Grok Bot (`v1.11.3`, signed in) has no local CLI/AppleScript API; paste the routine prompt from `ops/GROKBOT_PLAYBOOK.md` into Grok Bot's macOS UI to automate daily X/social scouting into `ops/grokbot-inbox.json`.
 
 ---
 

@@ -79,18 +79,73 @@ function buildOutreachPacket(lead) {
   };
 }
 
+function buildPerformerInvitePacket(prospect) {
+  const name = prospect.name || prospect.handle || "there";
+  const cityText = prospect.city || "your metro area";
+  const subject = `Fellow Stilt Walker Here — Free 0%-Commission Listing for ${name} on StiltWalker.net`;
+  const emailBody = [
+    `Hi ${name},`,
+    ``,
+    `I'm Beau Carnes—a fellow stilt walker & stilt juggler, and I just launched StiltWalker.net (America's dedicated stilt walker directory, gear review lab, and venue safety toolkit).`,
+    ``,
+    `Unlike GigSalad or Bark (which take ~15% commission or charge $479/yr), StiltWalker.net is 0% commission—event planners in ${cityText} contact you directly and you keep 100% of your gig pay.`,
+    ``,
+    `We're seeding our founding roster in ${cityText} right now and would love to feature your act for free:`,
+    `• Claim your free 90-second profile: https://stiltwalker.net/join/`,
+    `• Free Venue Safety Rider Generator (ceiling clearance, wind cutoffs, mounting chair): https://stiltwalker.net/contract-rider/`,
+    ``,
+    `If you ever want pinned #1 placement in ${cityText} with 24-hour priority lead routing, our Founding Pro rate is just $19/mo (1 gig pays for 2+ years)—but the free listing is yours forever.`,
+    ``,
+    `Stay safe up there,`,
+    `Beau Carnes`,
+    `Founder, StiltWalker.net`
+  ].join("\n");
+
+  const dmBody =
+    prospect.replyDraft ||
+    `Hey ${name}! Fellow stilt walker here (I run StiltWalker.net). We're building a 0%-commission US stilt walker directory + free Venue Safety Rider tool and would love to list your ${cityText} act for free: https://stiltwalker.net/join/`;
+
+  return {
+    id: `invite_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+    type: "performer_recruitment",
+    createdAt: new Date().toISOString(),
+    status: "ready_for_outreach",
+    city: cityText,
+    prospect: {
+      name,
+      handle: prospect.handle || "",
+      website: prospect.website || prospect.url || "",
+      email: prospect.email || "",
+      specialties: prospect.specialties || ""
+    },
+    subject,
+    emailBody,
+    dmBody
+  };
+}
+
 function runConcierge() {
   const captured = loadJson(leadsFile, []);
-  const grokInbox = loadJson(grokInboxFile, { eventBuyerLeads: [], performerOutreachProspects: [] });
+  const grokInbox = loadJson(grokInboxFile, { buyerLeads: [], eventBuyerLeads: [], performerProspects: [], performerOutreachProspects: [] });
   const existingQueue = loadJson(outreachQueueFile, { updatedAt: null, packets: [] });
 
   const quoteLeads = [
     ...captured.filter((x) => x.formType === "quote"),
+    ...(grokInbox.buyerLeads || []),
     ...(grokInbox.eventBuyerLeads || [])
   ];
 
+  const performerProspects = [
+    ...(grokInbox.performerProspects || []),
+    ...(grokInbox.performerOutreachProspects || [])
+  ];
+
   const existingSignatures = new Set(
-    (existingQueue.packets || []).map((p) => `${p.city}|${p.leadSummary?.eventDate}|${p.leadSummary?.eventType}`)
+    (existingQueue.packets || []).map((p) =>
+      p.type === "performer_recruitment"
+        ? `perf|${p.prospect?.name || ""}|${p.city || ""}`
+        : `${p.city}|${p.leadSummary?.eventDate}|${p.leadSummary?.eventType}`
+    )
   );
 
   let added = 0;
@@ -103,13 +158,23 @@ function runConcierge() {
     }
   }
 
+  let invitesAdded = 0;
+  for (const prospect of performerProspects) {
+    const sig = `perf|${prospect.name || prospect.handle || ""}|${prospect.city || ""}`;
+    if (!existingSignatures.has(sig)) {
+      existingQueue.packets.push(buildPerformerInvitePacket(prospect));
+      existingSignatures.add(sig);
+      invitesAdded++;
+    }
+  }
+
   existingQueue.updatedAt = new Date().toISOString();
   existingQueue.seedRosterCount = seedPerformers.length;
   existingQueue.coveredMetros = cities.length;
 
   fs.writeFileSync(outreachQueueFile, JSON.stringify(existingQueue, null, 2), "utf8");
   console.log(
-    `[Concierge] Seed Roster: ${seedPerformers.length} regional acts across ${cities.length} metros | New live-lead outreach packets queued: ${added} (Total: ${existingQueue.packets.length})`
+    `[Concierge] Seed Roster: ${seedPerformers.length} regional acts across ${cities.length} metros | New live-lead packets: ${added} | New performer invites: ${invitesAdded} (Total: ${existingQueue.packets.length})`
   );
 }
 

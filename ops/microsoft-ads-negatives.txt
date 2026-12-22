@@ -1,0 +1,49 @@
+# Microsoft Advertising Negative Keywords — Campaign #571985127
+# Paste into Campaign #571985127 -> Keywords -> Negative Keywords (Phrase/Broad Match)
+# Prevents wasted $0.65 CPC clicks on birds, construction drywallers, houses, and DIY crafts.
+
+banded stilt
+black-necked stilt
+black winged stilt
+stilt bird
+stilt sandpiper
+bird
+birds
+houses on stilts
+house on stilts
+cabin on stilts
+beach house
+construction
+drywall repair
+drywall contractor
+drywall taping
+drywall mud
+sheetrock
+plaster
+painter
+painting
+home depot
+lowes
+harbor freight
+used
+craigslist
+free
+diy
+how to make
+homemade
+kids
+toddler
+wooden toy
+bucket stilts
+tin can stilts
+salary
+jobs
+career
+resume
+wikipedia
+definition
+meaning
+clipart
+coloring page
+svg
+png
