@@ -10,7 +10,7 @@
 ## 1. Mission & Owner Mandate
 Beau Carnes owns `stiltwalker.net` (registered Dec 4, 2016 at IONOS) and delegated full strategic & operational ownership with:
 - **Goal:** Generate sustainable revenue from `stiltwalker.net`.
-- **Budget:** `$50.00/month` total cap for ads and services (currently `$46.25/mo` allocated, `$3.75/mo` reserve).
+- **Budget:** `$50.00/month` total cap for ads and services (currently `$1.25/mo` allocated while ads are paused, `$48.75/mo` reserve).
 - **Founder Edge:** Beau has real-world experience as a stilt walker and stilt juggler; his 3 real performance photos are live in `public/images/founder/` (`beau-1-tallship-stilts.jpg`, `beau-2-parade-juggling.jpg`, `beau-3-festival-stilts.jpg`).
 - **Companion Tool:** Beau also has **Grok Bot** (`/Applications/Grok Bot.app`) available for X/social lead scouting and performer outreach (see `ops/GROKBOT_PLAYBOOK.md` and `ops/grokbot-inbox.json`).
 
@@ -47,9 +47,9 @@ All monetization URLs are centralized in `data/monetization.json`:
 | **Website & Hosting** | **LIVE (`HTTP/2 200`)** | 36 static SEO pages built by `scripts/build.js` -> GitHub Pages (`beaucarnes/stiltwalker.net`, `gh-pages` branch) -> `https://stiltwalker.net/` with HTTPS enforced. |
 | **Domain & DNS (IONOS)** | **LIVE & Auto-Renew ON** | Reset off parking nameservers; 4 GitHub Pages `A` records (`185.199.108-111.153`), `CNAME www -> beaucarnes.github.io`, GSC `TXT` record. Auto-renewed past `2026-12-04` (next renewal `2027-12-04`). |
 | **Google Search Console** | **VERIFIED** | `sc-domain:stiltwalker.net` verified via DNS TXT (`google-site-verification=X7q8g8PoYUTLYdeA2RZKIA_KMD5doJAcyRczmT95DdM`). Sitemap `https://stiltwalker.net/sitemap.xml` submitted. |
-| **Bing Webmaster Tools** | **Meta + XML Deployed** | `msvalidate.01` (`61FE2891E85EE5BFAFB4439A30F24072`) and `public/BingSiteAuth.xml` deployed; verify & submit sitemap once signed into Bing Webmaster Tools. |
+| **Bing Webmaster Tools** | **VERIFIED** | `msvalidate.01` (`61FE2891E85EE5BFAFB4439A30F24072`) + `public/BingSiteAuth.xml`; sitemap submitted Dec 22, 2026. |
 | **Stripe (`Beau Media LLC`)** | **4/4 Live Links** | Account `acct_1RHX4JBRTVk7hxRF`. All 4 `buy.stripe.com` links wired into `data/monetization.json`, `scripts/build.js`, and `public/js/app.js`. |
-| **Microsoft Advertising** | **LIVE (`$1.50/day`)** | Account `EffortlessInvoice.com (G107NA7A)`, `campaignId=571985127` (`StiltWalker.net - High Intent Hire & Performer Search`). `$1.50/day` (`$45/mo`), `$0.65` Max CPC, `AI Max` OFF, 13 exact/phrase keywords. |
+| **Microsoft Advertising** | **PAUSED** | Account `EffortlessInvoice.com (G107NA7A)`, `campaignId=571985127` (`StiltWalker.net - High Intent Hire & Performer Search`). `$1.50/day` (`$45/mo`) when live, `$0.65` Max CPC, `AI Max` OFF, 13 exact/phrase keywords, 45 negatives. |
 | **Scheduled Ops (Antigravity)** | **Configured** | `~/.gemini/config/sidecars/stiltwalker-owner-ops/sidecar.json` (`Mon/Wed/Fri @ 9:00 AM ET`). |
 
 ---
